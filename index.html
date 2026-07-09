@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Builder Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Resume Builder Website</h1>
+
+  <div class="container">
+    <div class="form-section">
+      <h2>Enter Your Resume Information</h2>
+
+      <input id="name" placeholder="Full Name">
+      <input id="title" placeholder="Professional Title">
+      <input id="email" placeholder="Email">
+      <input id="phone" placeholder="Phone Number">
+      <textarea id="summary" placeholder="Professional Summary"></textarea>
+      <textarea id="skills" placeholder="Skills"></textarea>
+      <textarea id="experience" placeholder="Work Experience"></textarea>
+      <textarea id="education" placeholder="Education"></textarea>
+
+      <button onclick="generateResume()">Generate Resume</button>
+    </div>
+
+    <div class="resume-preview">
+      <h2 id="previewName">Your Name</h2>
+      <h3 id="previewTitle">Professional Title</h3>
+      <p id="previewContact">Email | Phone</p>
+
+      <h4>Professional Summary</h4>
+      <p id="previewSummary"></p>
+
+      <h4>Skills</h4>
+      <p id="previewSkills"></p>
+
+      <h4>Experience</h4>
+      <p id="previewExperience"></p>
+
+      <h4>Education</h4>
+      <p id="previewEducation"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
